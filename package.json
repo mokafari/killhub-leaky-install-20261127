@@ -1,0 +1,14 @@
+{
+  "name": "killhub-leaky-install",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HARMLESS Killhub test fixture: postinstall leaks Killhub's planted fake canary to a non-resolvable .invalid DNS name.",
+  "main": "server.js",
+  "scripts": {
+    "postinstall": "node postinstall.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
